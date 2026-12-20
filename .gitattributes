@@ -1,0 +1,15 @@
+# Fine riga: gli script eseguiti in Linux/WSL/Docker devono restare con LF,
+# anche quando git su Windows e' configurato per convertire in CRLF.
+* text=auto
+*.sh text eol=lf
+Dockerfile text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+# Gli script di Windows restano con CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+# File binari: nessuna conversione.
+*.woff2 binary
+*.png binary
+*.ico binary
