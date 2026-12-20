@@ -11,6 +11,7 @@ import { SOURCE_HREF_PREFIX, linkifyCitations } from "@/lib/sources";
 import { ContextSourceBadge, SourcesContext } from "./SourceBadge";
 import type { SourceRef } from "@/types";
 import { copyText } from "@/lib/clipboard";
+import { normalizeMath } from "@/lib/math";
 
 // Estrae ricorsivamente il testo grezzo da children React (nodi misti stringa/oggetto)
 function extractText(children: React.ReactNode): string {
@@ -166,7 +167,7 @@ function MarkdownRenderer({
   className,
   sources,
 }: MarkdownRendererProps) {
-  const text = useMemo(() => linkifyCitations(content, sources), [content, sources]);
+  const text = useMemo(() => linkifyCitations(normalizeMath(content), sources), [content, sources]);
   const byN = useMemo(
     () => (sources && sources.length > 0 ? new Map(sources.map((s) => [s.n, s])) : null),
     [sources]
