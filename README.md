@@ -130,6 +130,13 @@ docs/       guide
 scripts/    script di supporto (host bridge Windows, diagnostica)
 ```
 
+## Licenza
+
+Distribuito con licenza [MIT](LICENSE).
+
+## Nota sul nome
+
+JARVIS è il nome di questo progetto personale e indipendente. Non è affiliato, sponsorizzato né approvato da Marvel, Disney o dai titolari di qualsiasi opera o marchio che usi un nome simile.
 ## Test
 
 - Backend: `cd backend && python -m pytest -q`
