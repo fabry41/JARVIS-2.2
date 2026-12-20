@@ -22,12 +22,20 @@ OpenAI (ad esempio OmniRoute): JARVIS non include nessun modello e nessuna chiav
 - **Voce**: microfono nel campo di scrittura (trascrizione), pulsante "Ascolta" su ogni risposta e lettura
   automatica opzionale. Il microfono richiede `https` o `localhost`.
 
+  <img width="1919" height="916" alt="image" src="https://github.com/user-attachments/assets/cd66808d-25f1-4628-8df6-78c3d9d26d43" />
+
+
 ### I tuoi documenti
 - Caricamento di PDF e altri documenti, con estrazione del testo, OCR per le scansioni e suddivisione in parti.
 - Ricerca semantica su **Qdrant**, con riscrittura della domanda, riordino dei risultati (reranker) e controllo
   che le fonti sostengano davvero la risposta.
 - **Grafo della conoscenza**: concetti e relazioni estratti dai documenti, usati per le domande trasversali.
 - Cartelle del PC collegabili in **sola lettura** (workspace): JARVIS legge i tuoi file senza poterli modificare.
+
+<img width="1919" height="915" alt="image" src="https://github.com/user-attachments/assets/cf48e882-6cf7-4f31-aee2-a6c88b41d736" />
+
+<img width="1919" height="915" alt="image" src="https://github.com/user-attachments/assets/9d5b10ec-a947-4dd7-b22b-43e7f62a36a6" />
+
 
 ### Memoria
 - Ricorda ciò che gli dici di te tra una chat e l'altra, con compattazione periodica.
@@ -43,12 +51,18 @@ OpenAI (ad esempio OmniRoute): JARVIS non include nessun modello e nessuna chiav
 - **Automazioni**: compiti a orario (un prompt o uno strumento salvato) o in reazione a un evento, come il
   caricamento di un documento. Ogni esecuzione è una chat a sé, con gli stessi permessi e le stesse approvazioni.
 
+<img width="1632" height="916" alt="image" src="https://github.com/user-attachments/assets/dbcd2405-d390-42ee-9fbe-98abd05c3a66" />
+
+
 ### Telefono e notifiche
 - App installabile (PWA). Con Tailscale puoi usarla dall'iPhone e ricevere **notifiche push** quando serve
   una tua approvazione o quando finisce un'automazione.
 
 ### Studio e diagnostica
 - Viste dedicate allo studio e ai progetti, e un riquadro Diagnostica per controllare lo stato dei servizi.
+
+<img width="1919" height="917" alt="image" src="https://github.com/user-attachments/assets/1a84acc4-c7df-4189-978e-ef5aebca8c80" />
+
 
 ---
 
