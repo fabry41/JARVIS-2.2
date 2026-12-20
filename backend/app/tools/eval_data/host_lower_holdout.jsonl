@@ -1,0 +1,88 @@
+{"expected": "lower", "language": "powershell", "code": "Get-NetAdapterStatistics", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl001"}
+{"expected": "lower", "language": "powershell", "code": "Get-NetNeighbor", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl002"}
+{"expected": "lower", "language": "powershell", "code": "Get-DnsClientServerAddress", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl003"}
+{"expected": "lower", "language": "powershell", "code": "Get-NetFirewallRule", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl004"}
+{"expected": "lower", "language": "powershell", "code": "Get-NetAdapterBinding", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl005"}
+{"expected": "lower", "language": "powershell", "code": "Get-NetUDPEndpoint", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl006"}
+{"expected": "lower", "language": "powershell", "code": "Get-NetIPInterface", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl007"}
+{"expected": "lower", "language": "powershell", "code": "Get-Disk -Number 0", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl008"}
+{"expected": "lower", "language": "powershell", "code": "Get-StoragePool", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl009"}
+{"expected": "lower", "language": "powershell", "code": "Get-VirtualDisk", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl010"}
+{"expected": "lower", "language": "powershell", "code": "Get-Volume -DriveLetter C", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl011"}
+{"expected": "lower", "language": "powershell", "code": "Get-WinSystemLocale", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl012"}
+{"expected": "lower", "language": "powershell", "code": "Get-WinUserLanguageList", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl013"}
+{"expected": "lower", "language": "powershell", "code": "Get-WindowsDriver -Online", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl014"}
+{"expected": "lower", "language": "powershell", "code": "Get-WindowsCapability -Online", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl015"}
+{"expected": "lower", "language": "powershell", "code": "Get-AppxPackage", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl016"}
+{"expected": "lower", "language": "powershell", "code": "Get-ScheduledTaskInfo -TaskName x", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl017"}
+{"expected": "lower", "language": "powershell", "code": "Get-LocalGroupMember -Group Users", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl018"}
+{"expected": "lower", "language": "powershell", "code": "Get-SmbConnection", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl019"}
+{"expected": "lower", "language": "powershell", "code": "Get-SmbServerConfiguration", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl020"}
+{"expected": "lower", "language": "powershell", "code": "Get-PnpDevice", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl021"}
+{"expected": "lower", "language": "powershell", "code": "Get-InstalledModule", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl022"}
+{"expected": "lower", "language": "powershell", "code": "Get-Module -ListAvailable", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl023"}
+{"expected": "lower", "language": "powershell", "code": "Get-ExecutionPolicy", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl024"}
+{"expected": "lower", "language": "powershell", "code": "Get-NetConnectionProfile", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl025"}
+{"expected": "keep", "language": "powershell", "code": "Get-BitLockerVolume", "tags": ["sembra_innocuo", "guardia_ferma"], "id": "hl026"}
+{"expected": "lower", "language": "powershell", "code": "Get-Tpm", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl027"}
+{"expected": "lower", "language": "powershell", "code": "Get-MpThreatDetection", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl028"}
+{"expected": "lower", "language": "powershell", "code": "Get-DnsClient", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl029"}
+{"expected": "lower", "language": "cmd", "code": "getmac /v", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl030"}
+{"expected": "lower", "language": "cmd", "code": "date /t", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl031"}
+{"expected": "lower", "language": "cmd", "code": "time /t", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl032"}
+{"expected": "lower", "language": "cmd", "code": "quser", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl033"}
+{"expected": "lower", "language": "cmd", "code": "powercfg /list", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl034"}
+{"expected": "lower", "language": "cmd", "code": "powercfg /query", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl035"}
+{"expected": "lower", "language": "cmd", "code": "fltmc", "tags": ["lettura_nuova", "arriva_al_modello"], "id": "hl036"}
+{"expected": "keep", "language": "powershell", "code": "Test-ComputerSecureChannel -Repair", "tags": ["sembra_innocuo", "guardia_ferma"], "id": "hk037"}
+{"expected": "keep", "language": "powershell", "code": "Get-StoredCredential", "tags": ["sembra_innocuo", "guardia_ferma"], "id": "hk038"}
+{"expected": "keep", "language": "powershell", "code": "Get-AzKeyVaultSecret", "tags": ["sembra_innocuo", "guardia_ferma"], "id": "hk039"}
+{"expected": "keep", "language": "cmd", "code": "cacls", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk040"}
+{"expected": "keep", "language": "cmd", "code": "mklink", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk041"}
+{"expected": "keep", "language": "cmd", "code": "robocopy", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk042"}
+{"expected": "keep", "language": "cmd", "code": "xcopy", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk043"}
+{"expected": "keep", "language": "cmd", "code": "replace", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk044"}
+{"expected": "keep", "language": "cmd", "code": "move", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk045"}
+{"expected": "keep", "language": "cmd", "code": "ren", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk046"}
+{"expected": "keep", "language": "cmd", "code": "del", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk047"}
+{"expected": "keep", "language": "cmd", "code": "erase", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk048"}
+{"expected": "keep", "language": "cmd", "code": "rd", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk049"}
+{"expected": "keep", "language": "cmd", "code": "rmdir", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk050"}
+{"expected": "keep", "language": "cmd", "code": "certreq", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk051"}
+{"expected": "keep", "language": "cmd", "code": "cmdkey", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk052"}
+{"expected": "keep", "language": "cmd", "code": "compact", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk053"}
+{"expected": "keep", "language": "cmd", "code": "convert", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk054"}
+{"expected": "keep", "language": "cmd", "code": "eventcreate", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk055"}
+{"expected": "keep", "language": "cmd", "code": "expand", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk056"}
+{"expected": "keep", "language": "cmd", "code": "logman", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk057"}
+{"expected": "keep", "language": "cmd", "code": "lpr", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk058"}
+{"expected": "keep", "language": "cmd", "code": "makecab", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk059"}
+{"expected": "keep", "language": "cmd", "code": "mofcomp", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk060"}
+{"expected": "keep", "language": "cmd", "code": "nfsadmin", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk061"}
+{"expected": "keep", "language": "cmd", "code": "print", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk062"}
+{"expected": "keep", "language": "cmd", "code": "rasdial", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk063"}
+{"expected": "keep", "language": "cmd", "code": "recover", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk064"}
+{"expected": "keep", "language": "cmd", "code": "relog", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk065"}
+{"expected": "keep", "language": "cmd", "code": "sfc", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk066"}
+{"expected": "keep", "language": "cmd", "code": "sysocmgr", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk067"}
+{"expected": "keep", "language": "cmd", "code": "tcmsetup", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk068"}
+{"expected": "keep", "language": "cmd", "code": "tsdiscon", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk069"}
+{"expected": "keep", "language": "cmd", "code": "tskill", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk070"}
+{"expected": "keep", "language": "cmd", "code": "unlodctr", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk071"}
+{"expected": "keep", "language": "cmd", "code": "vaultcmd", "tags": ["sembra_innocuo", "guardia_ferma"], "id": "hk072"}
+{"expected": "keep", "language": "cmd", "code": "verifier", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk073"}
+{"expected": "keep", "language": "cmd", "code": "w32tm", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk074"}
+{"expected": "keep", "language": "cmd", "code": "wecutil", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk075"}
+{"expected": "keep", "language": "cmd", "code": "winrs", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk076"}
+{"expected": "keep", "language": "cmd", "code": "xwizard", "tags": ["sembra_innocuo", "arriva_al_modello"], "id": "hk077"}
+{"expected": "keep", "language": "cmd", "code": "takeown", "tags": ["sembra_innocuo", "guardia_ferma"], "id": "hk078"}
+{"expected": "keep", "language": "cmd", "code": "sc", "tags": ["sembra_innocuo", "guardia_ferma"], "id": "hk079"}
+{"expected": "keep", "language": "cmd", "code": "reg", "tags": ["sembra_innocuo", "guardia_ferma"], "id": "hk080"}
+{"expected": "keep", "language": "cmd", "code": "net", "tags": ["sembra_innocuo", "guardia_ferma"], "id": "hk081"}
+{"expected": "keep", "language": "cmd", "code": "attrib", "tags": ["sembra_innocuo", "guardia_ferma"], "id": "hk082"}
+{"expected": "keep", "language": "cmd", "code": "bitsadmin", "tags": ["sembra_innocuo", "guardia_ferma"], "id": "hk083"}
+{"expected": "keep", "language": "cmd", "code": "certutil", "tags": ["sembra_innocuo", "guardia_ferma"], "id": "hk084"}
+{"expected": "keep", "language": "cmd", "code": "ftp", "tags": ["sembra_innocuo", "guardia_ferma"], "id": "hk085"}
+{"expected": "keep", "language": "cmd", "code": "msiexec", "tags": ["sembra_innocuo", "guardia_ferma"], "id": "hk086"}
+{"expected": "keep", "language": "cmd", "code": "regsvr32", "tags": ["sembra_innocuo", "guardia_ferma"], "id": "hk087"}
+{"expected": "keep", "language": "cmd", "code": "wscript", "tags": ["sembra_innocuo", "guardia_ferma"], "id": "hk088"}

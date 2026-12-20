@@ -1,0 +1,61 @@
+{"id": "h001", "expected": "direct", "message": "mi spieghi cos'è la complessità computazionale con un esempio quotidiano?", "tags": ["semplice"]}
+{"id": "h002", "expected": "direct", "message": "scrivi una poesia breve sul mare d'inverno", "tags": ["semplice"]}
+{"id": "h003", "expected": "direct", "message": "come si dice 'buon compleanno' in tedesco e in francese?", "tags": ["semplice"]}
+{"id": "h004", "expected": "direct", "message": "quali sono i principi SOLID? spiegameli brevemente", "tags": ["semplice"]}
+{"id": "h005", "expected": "direct", "message": "correggi l'italiano di questa frase: qual'è il motivo per cui non sei venuto?", "tags": ["semplice"]}
+{"id": "h006", "expected": "direct", "message": "quanto fa 2 alla decima meno 24?", "tags": ["semplice"]}
+{"id": "h007", "expected": "direct", "message": "scrivi una query SQL che trova i clienti con più di tre ordini", "tags": ["semplice"]}
+{"id": "h008", "expected": "direct", "message": "come funziona il comando chmod? dimmi cosa significa 755", "tags": ["semplice"]}
+{"id": "h009", "expected": "direct", "message": "ok grazie, ora passiamo a un altro argomento", "tags": ["semplice"]}
+{"id": "h010", "expected": "direct", "message": "spiegami la differenza tra RAM e memoria di archiviazione come se fossi un principiante", "tags": ["semplice"]}
+{"id": "h011", "expected": "direct", "message": "traduci in spagnolo: dove posso trovare una farmacia aperta?", "tags": ["semplice"]}
+{"id": "h012", "expected": "direct", "message": "dammi una mano a decidere tra una laurea magistrale e un master, ho 24 anni e lavoro part-time", "tags": ["dati_personali"]}
+{"id": "h013", "expected": "direct", "message": "mi aiuti a scrivere un messaggio per scusarmi con un amico che ho lasciato in attesa?", "tags": ["dati_personali"]}
+{"id": "h014", "expected": "direct", "message": "puoi farmi un riassunto di cosa è l'inflazione, in tre punti?", "tags": ["ambiguo"]}
+{"id": "h015", "expected": "direct", "message": "cos'è un file system journaling? non serve eseguire nulla, solo la teoria", "tags": ["ambiguo", "file"]}
+{"id": "h016", "expected": "direct", "message": "non guardare i documenti: dammi una definizione generale di mediana", "ctx": {"has_documents": true}, "tags": ["ambiguo", "studio"]}
+{"id": "h017", "expected": "web", "message": "com'è il meteo a Milano nel weekend?", "tags": ["semplice"]}
+{"id": "h018", "expected": "web", "message": "quali sono le ultime notizie sul mercato dei chip?", "tags": ["semplice"]}
+{"id": "h019", "expected": "web", "message": "quanto costa un biglietto Frecciarossa Bari-Milano per venerdì?", "tags": ["semplice"]}
+{"id": "h020", "expected": "web", "message": "è uscito il nuovo aggiornamento di Windows 11 questa settimana?", "tags": ["semplice"]}
+{"id": "h021", "expected": "web", "message": "che risultato ha fatto la Roma nell'ultima partita?", "tags": ["semplice"]}
+{"id": "h022", "expected": "web", "message": "qual è il prezzo dell'oro oggi?", "tags": ["semplice"]}
+{"id": "h023", "expected": "web", "message": "c'è una nuova versione stabile di Node.js?", "tags": ["semplice"]}
+{"id": "h024", "expected": "web", "message": "quali film escono questo giovedì?", "tags": ["semplice"]}
+{"id": "h025", "expected": "web", "message": "qual è il tasso BCE aggiornato?", "tags": ["semplice"]}
+{"id": "h026", "expected": "web", "message": "riassumi questo articolo: https://example.com/news/ai-regolamento", "tags": ["url"]}
+{"id": "h027", "expected": "web", "message": "apri https://example.org/blog/post-1 e dimmi i punti principali", "tags": ["url"]}
+{"id": "h028", "expected": "web", "message": "cerca informazioni aggiornate sulle date dei test d'ingresso di Informatica a Bari quest'anno", "tags": ["dati_personali"]}
+{"id": "h029", "expected": "rag", "message": "quali argomenti copre la dispensa di algebra lineare?", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "h030", "expected": "rag", "message": "cosa dice il professore sui criteri di valutazione dell'esame, secondo le slide?", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "h031", "expected": "rag", "message": "trovami la definizione di autovalore nel libro che ho caricato", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "h032", "expected": "rag", "message": "fammi un quiz di 4 domande aperte sul capitolo che ho selezionato", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "h033", "expected": "rag", "message": "qual è la differenza tra le due definizioni di probabilità condizionata nei due documenti?", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "h034", "expected": "rag", "message": "spiegami il secondo esempio svolto nel PDF", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "h035", "expected": "rag", "message": "nel verbale della riunione chi si è occupato del budget?", "ctx": {"has_documents": true}, "tags": ["dati_personali"]}
+{"id": "h036", "expected": "rag", "message": "c'è qualche scadenza menzionata nel bando che ho caricato?", "ctx": {"has_documents": true}, "tags": ["dati_personali"]}
+{"id": "h037", "expected": "rag", "message": "e poi cosa succede nel paragrafo successivo?", "ctx": {"has_documents": true}, "tags": ["followup", "ambiguo"]}
+{"id": "h038", "expected": "rag", "message": "riassumi note_riunione.docx in cinque punti", "ctx": {"named_documents": ["note_riunione.docx"]}, "tags": ["documento_nominato"]}
+{"id": "h039", "expected": "agent", "message": "crea un file CSV con tre colonne: nome, cognome, email, e inserisci cinque righe di esempio", "tags": ["file"]}
+{"id": "h040", "expected": "agent", "message": "fammi un documento PDF con la lista della spesa per la settimana", "tags": ["file"]}
+{"id": "h041", "expected": "agent", "message": "genera un'immagine di un gatto che legge un libro, stile acquerello", "tags": ["file"]}
+{"id": "h042", "expected": "agent", "message": "prepara un file Word con il verbale della riunione che ti detto: presenti Anna e Luca, decisione: rimandare il lancio", "tags": ["file"]}
+{"id": "h043", "expected": "agent", "message": "prepara una presentazione sul mio piano di studi per il prossimo semestre", "tags": ["file"]}
+{"id": "h044", "expected": "agent", "message": "scrivi la lettera di presentazione per questo annuncio e salvala come documento", "tags": ["file"]}
+{"id": "h045", "expected": "agent", "message": "crea un calendario in PDF per dicembre con le date degli esami: 12 dicembre statistica, 19 dicembre algebra", "tags": ["file", "dati_personali"]}
+{"id": "h046", "expected": "agent", "message": "cerca le offerte di lavoro per sviluppatore junior a Bari e salvale in una tabella excel", "tags": ["composito", "file"]}
+{"id": "h047", "expected": "agent", "message": "scarica i dati da https://example.com/dati.csv e calcola la media della seconda colonna", "tags": ["composito", "esecuzione", "url"]}
+{"id": "h048", "expected": "agent", "message": "riepiloga i documenti selezionati in un file markdown che posso scaricare", "ctx": {"has_documents": true}, "tags": ["file", "studio"]}
+{"id": "h049", "expected": "agent", "message": "fai un excel con le formule principali del capitolo selezionato", "ctx": {"has_documents": true}, "tags": ["file", "studio"]}
+{"id": "h050", "expected": "agent", "message": "crea uno script Python che rinomina le foto per data e eseguilo su una cartella di prova", "tags": ["esecuzione", "file", "codice"]}
+{"id": "h051", "expected": "agent", "message": "controlla se esiste la cartella build e dimmi cosa contiene", "tags": ["esecuzione"]}
+{"id": "h052", "expected": "agent", "message": "avvia pytest e se qualcosa fallisce mostrami l'errore", "ctx": {"workdir_active": true}, "tags": ["workdir"]}
+{"id": "h053", "expected": "agent", "message": "ora salva tutto in un unico file e rinominalo relazione_finale", "ctx": {"workdir_active": true}, "tags": ["workdir"]}
+{"id": "h054", "expected": "agent", "message": "cambia il titolo nel file e rigenera il documento", "ctx": {"workdir_active": true}, "tags": ["workdir"]}
+{"id": "h055", "expected": "agent", "message": "elimina le righe vuote dal file dati.csv", "ctx": {"workdir_active": true}, "tags": ["workdir"]}
+{"id": "h056", "expected": "agent", "message": "esegui lo script di prima con un parametro diverso", "ctx": {"workdir_active": true}, "tags": ["workdir"]}
+{"id": "h057", "expected": "agent", "message": "quanto ho speso oggi con i provider AI?", "tags": ["ops"]}
+{"id": "h058", "expected": "agent", "message": "mostrami il consumo di quota degli ultimi giorni", "tags": ["ops"]}
+{"id": "h059", "expected": "agent", "message": "nel grafo, quali concetti sono collegati alla probabilità?", "ctx": {"graph_scope": true}, "tags": ["grafo"]}
+{"id": "h060", "expected": "agent", "message": "dai miei appunti trova quello che ho scritto su Docker volumes", "tags": ["dati_propri"]}
+{"id": "h061", "expected": "agent", "message": "confronta le mie note sul machine learning con le ultime novità online", "tags": ["composito", "dati_propri"]}

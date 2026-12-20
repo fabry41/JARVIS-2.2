@@ -1,0 +1,3 @@
+[allowlist]
+description = "Chiavi finte nei test"
+paths = ['''backend/tests/''']

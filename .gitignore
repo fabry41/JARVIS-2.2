@@ -1,0 +1,49 @@
+# --- Segreti / Ambiente ---
+secrets/
+.env
+.env.local
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# --- Dati e log persistenti (mai in Git) ---
+backend/data/
+backend/logs/
+qdrant_storage/
+searxng/
+
+# --- Frontend (verrà popolato nel blocco Frontend) ---
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# --- Test / Coverage ---
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# --- Aggiunte per la pubblicazione: mai in Git ---
+.env.*
+!.env.example
+*.pem
+id_ed25519*
+known_hosts
+*.db
+*.sqlite
+*.sqlite3
+*.log
+documentazione/
+workspace/
+scratch/
+*.zip
+*.zip.0*

@@ -1,0 +1,109 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    image: jarvis-backend:2.2
+    container_name: jarvis_backend
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      # Dentro la rete Docker Qdrant è raggiungibile solo col nome del servizio:
+      # "localhost" punterebbe al container backend stesso. `environment` ha la
+      # precedenza su env_file, quindi vale anche se nel .env c'è un altro valore.
+      - QDRANT_HOST=qdrant
+      - QDRANT_HTTP_PORT=6333
+      - QDRANT_GRPC_PORT=6334
+      # Mappa container ⇄ PC: l'interfaccia mostra e accetta percorsi Windows. Es. nel .env:
+      #   WORKSPACE_PATH_MAP=/workspace=C:\Users\te\Progetti
+      - WORKSPACE_PATH_MAP=${WORKSPACE_PATH_MAP:-}
+    ports:
+      - "${BACKEND_PORT:-8000}:8000"
+    # Host-Bridge (Fase 8): su Docker Desktop host.docker.internal esiste già; la riga rende lo stesso nome
+    # valido anche su un motore Docker Linux. Serve solo al terminale nativo di Windows (Kill Switch bloccato di base).
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./backend/app:/app/app:ro
+      - ./backend/tests:/app/tests:ro
+      - ./backend/pytest.ini:/app/pytest.ini:ro
+      - ./backend/data:/app/data
+      - ./backend/logs:/app/logs
+      # Workspace dello Studio e dei tool file: UNA cartella ampia del PC, in SOLA LETTURA, montata una volta sola.
+      # Nel .env: WORKSPACE_HOST_DIR=C:/Users/te/Progetti  (e WORKSPACE_PATH_MAP come sopra). Poi le sottocartelle si
+      # autorizzano dall'interfaccia (Progetti → Cartelle autorizzate: /workspace/mio-progetto) senza più toccare Docker.
+      - ${WORKSPACE_HOST_DIR:-./workspace}:/workspace:ro
+      # Chiave SSH dedicata + known_hosts, creati da scripts/windows/setup-host-bridge.ps1. SOLA LETTURA.
+      # Se la cartella non esiste ancora, Docker ne crea una vuota: /tools/host/status dirà «key_missing».
+      - ./secrets/host_bridge:/run/secrets/host_bridge:ro
+    depends_on:
+      - qdrant
+      - searxng
+    networks:
+      - jarvis_network
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+  qdrant:
+    image: qdrant/qdrant:v1.12.4
+    container_name: jarvis_qdrant
+    restart: unless-stopped
+    ports:
+      - "${QDRANT_HTTP_PORT:-6333}:6333"
+      - "${QDRANT_GRPC_PORT:-6334}:6334"
+    volumes:
+      - qdrant_storage:/qdrant/storage
+    networks:
+      - jarvis_network
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c 'echo > /dev/tcp/127.0.0.1/6333' || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+  searxng:
+    image: searxng/searxng:latest
+    container_name: jarvis_searxng
+    restart: unless-stopped
+    ports:
+      - "${SEARXNG_PORT:-8080}:8080"
+    volumes:
+      - ./searxng:/etc/searxng:rw
+    environment:
+      - SEARXNG_BASE_URL=http://localhost:${SEARXNG_PORT:-8080}/
+      - INSTANCE_NAME=jarvis-searxng
+    networks:
+      - jarvis_network
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        - NEXT_PUBLIC_API_URL=http://localhost:8000
+    image: jarvis-frontend:2.2
+    container_name: jarvis_frontend
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "${FRONTEND_PORT:-3000}:3000"
+    depends_on:
+      - backend
+    networks:
+      - jarvis_network
+
+networks:
+  jarvis_network:
+    name: jarvis_network
+    driver: bridge
+
+volumes:
+  qdrant_storage:
+    name: jarvis_qdrant_storage

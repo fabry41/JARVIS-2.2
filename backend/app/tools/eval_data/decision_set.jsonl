@@ -1,0 +1,157 @@
+{"id": "s001", "expected": "direct", "message": "ciao", "tags": ["semplice"]}
+{"id": "s002", "expected": "direct", "message": "grazie, sei stato utile", "tags": ["semplice"]}
+{"id": "s003", "expected": "direct", "message": "spiegami la differenza tra processo e thread", "tags": ["semplice"]}
+{"id": "s004", "expected": "direct", "message": "traduci in inglese: 'ci vediamo domani alla riunione delle dieci'", "tags": ["semplice"]}
+{"id": "s005", "expected": "direct", "message": "quanto fa il 17% di 2340?", "tags": ["semplice"]}
+{"id": "s006", "expected": "direct", "message": "scrivi una funzione Python che inverte una stringa", "tags": ["semplice"]}
+{"id": "s007", "expected": "direct", "message": "cos'è il teorema del limite centrale in due righe?", "tags": ["semplice"]}
+{"id": "s008", "expected": "direct", "message": "dammi tre idee per il nome di una startup che vende caffè", "tags": ["semplice"]}
+{"id": "s009", "expected": "direct", "message": "riscrivi questa frase in modo più formale: ehi, mandami i dati quando puoi", "tags": ["semplice"]}
+{"id": "s010", "expected": "direct", "message": "come si calcola la varianza campionaria?", "tags": ["semplice"]}
+{"id": "s011", "expected": "direct", "message": "qual è la capitale della Mongolia?", "tags": ["semplice"]}
+{"id": "s012", "expected": "direct", "message": "spiegami cos'è una API REST e poi dammi un esempio di endpoint in FastAPI per creare un utente", "tags": ["composito", "codice"]}
+{"id": "s013", "expected": "direct", "message": "confronta Postgres e MySQL in una tabella con pro e contro e dimmi quale sceglieresti per un gestionale", "tags": ["composito"]}
+{"id": "s014", "expected": "direct", "message": "scrivi una mail al mio professore per chiedere una proroga sulla consegna della tesi, tono cortese ma diretto", "tags": ["composito", "dati_personali"]}
+{"id": "s015", "expected": "direct", "message": "ho un colloquio lunedì, simulami le domande tipiche per un ruolo da sviluppatore backend e aspetta le mie risposte", "tags": ["composito"]}
+{"id": "s016", "expected": "direct", "message": "puoi aiutarmi con il file?", "tags": ["ambiguo"]}
+{"id": "s017", "expected": "direct", "message": "mi serve un riassunto", "tags": ["ambiguo"]}
+{"id": "s018", "expected": "direct", "message": "cerca di spiegarmi meglio il punto precedente", "tags": ["ambiguo"]}
+{"id": "s019", "expected": "direct", "message": "dimmi dove posso trovare un buon equilibrio tra studio e riposo", "tags": ["ambiguo"]}
+{"id": "s020", "expected": "direct", "message": "apri il discorso sulla differenza tra stack e heap", "tags": ["ambiguo"]}
+{"id": "s021", "expected": "direct", "message": "esegui mentalmente questo codice e dimmi cosa stampa: for i in range(3): print(i*2)", "tags": ["ambiguo"]}
+{"id": "s022", "expected": "direct", "message": "quali sono i vantaggi del formato PDF rispetto al DOCX?", "tags": ["ambiguo"]}
+{"id": "s023", "expected": "direct", "message": "come faccio a creare un file zip da terminale su Linux? spiegami solo il comando", "tags": ["ambiguo"]}
+{"id": "s024", "expected": "direct", "message": "cosa significa 'docker compose up -d --build'?", "tags": ["ambiguo"]}
+{"id": "s025", "expected": "direct", "message": "scrivi uno script bash che elenca i file più grandi di una cartella, non lo eseguire, voglio solo vederlo", "tags": ["ambiguo", "codice", "file"]}
+{"id": "s026", "expected": "direct", "message": "senza guardare i documenti, spiegami cos'è la curtosi", "ctx": {"has_documents": true}, "tags": ["ambiguo", "studio"]}
+{"id": "s027", "expected": "direct", "message": "ho 34 anni, peso 78 kg e sono alto 1,80: che significa un BMI di 24?", "tags": ["dati_personali"]}
+{"id": "s028", "expected": "direct", "message": "mi sento molto stressato per l'esame di lunedì, hai qualche consiglio per organizzarmi?", "tags": ["dati_personali"]}
+{"id": "s029", "expected": "direct", "message": "sto pensando di cambiare lavoro dopo cinque anni in azienda, aiutami a fare una lista di pro e contro", "tags": ["dati_personali"]}
+{"id": "s030", "expected": "direct", "message": "mi chiamo Giovanni e vivo a Milano, consigliami un modo per organizzare lo studio serale", "tags": ["dati_personali"]}
+{"id": "s031", "expected": "direct", "message": "il mio affitto è di 650 euro e guadagno 1800 netti: quanto dovrei risparmiare al mese in teoria?", "tags": ["dati_personali"]}
+{"id": "s032", "expected": "direct", "message": "e se invece usassi un altro approccio?", "tags": ["followup"]}
+{"id": "s033", "expected": "direct", "message": "ok, più breve", "tags": ["followup"]}
+{"id": "s034", "expected": "direct", "message": "perché?", "tags": ["followup"]}
+{"id": "s035", "expected": "direct", "message": "continua", "tags": ["followup"]}
+{"id": "s036", "expected": "direct", "message": "puoi farlo in modo più semplice, come se avessi dieci anni?", "tags": ["followup"]}
+{"id": "s037", "expected": "direct", "message": "perché questo codice dà errore? def f(x): return x +", "tags": ["codice"]}
+{"id": "s038", "expected": "direct", "message": "ottimizza questa query SQL: SELECT * FROM ordini WHERE YEAR(data) = 2024", "tags": ["codice"]}
+{"id": "s039", "expected": "direct", "message": "spiegami come funziona async/await in Python con un esempio", "tags": ["codice"]}
+{"id": "s040", "expected": "direct", "message": "scrivi un test pytest per una funzione che somma due numeri", "tags": ["codice"]}
+{"id": "s041", "expected": "direct", "message": "mi fai un esempio di componente React con useState?", "tags": ["codice"]}
+{"id": "s042", "expected": "direct", "message": "qual è la differenza tra git merge e git rebase?", "tags": ["codice"]}
+{"id": "s043", "expected": "web", "message": "che tempo fa a Bari domani?", "tags": ["semplice"]}
+{"id": "s044", "expected": "web", "message": "ultime notizie su OpenAI", "tags": ["semplice"]}
+{"id": "s045", "expected": "web", "message": "quanto costa oggi un bitcoin in euro?", "tags": ["semplice"]}
+{"id": "s046", "expected": "web", "message": "qual è l'ultima versione di Next.js?", "tags": ["semplice"]}
+{"id": "s047", "expected": "web", "message": "chi ha vinto ieri sera in Champions League?", "tags": ["semplice"]}
+{"id": "s048", "expected": "web", "message": "cerca online le novità di Python 3.14", "tags": ["semplice"]}
+{"id": "s049", "expected": "web", "message": "orari dei treni da Bari a Roma per domani mattina", "tags": ["semplice"]}
+{"id": "s050", "expected": "web", "message": "prezzo attuale della GPU RTX 5070", "tags": ["semplice"]}
+{"id": "s051", "expected": "web", "message": "com'è il cambio euro dollaro adesso?", "tags": ["semplice"]}
+{"id": "s052", "expected": "web", "message": "trovami recensioni recenti del portatile Lenovo ThinkPad X1", "tags": ["semplice"]}
+{"id": "s053", "expected": "web", "message": "è uscita una nuova versione di Docker Desktop?", "tags": ["semplice"]}
+{"id": "s054", "expected": "web", "message": "quando esce il prossimo iPhone?", "tags": ["semplice"]}
+{"id": "s055", "expected": "web", "message": "quanto costa un abbonamento Netflix in Italia adesso?", "tags": ["semplice"]}
+{"id": "s056", "expected": "web", "message": "che film danno stasera al cinema a Bari?", "tags": ["semplice"]}
+{"id": "s057", "expected": "web", "message": "ci sono scioperi dei trasporti questa settimana?", "tags": ["semplice"]}
+{"id": "s058", "expected": "web", "message": "la libreria pandas ha rilasciato qualcosa questo mese?", "tags": ["semplice"]}
+{"id": "s059", "expected": "web", "message": "chi è l'attuale presidente della Regione Puglia?", "tags": ["semplice"]}
+{"id": "s060", "expected": "web", "message": "leggi questa pagina e riassumimela: https://example.com/articolo", "tags": ["url"]}
+{"id": "s061", "expected": "web", "message": "cosa dice questo link? https://docs.python.org/3/whatsnew/", "tags": ["url"]}
+{"id": "s062", "expected": "web", "message": "controlla se il sito https://example.org/status è raggiungibile e dimmi cosa riporta", "tags": ["url"]}
+{"id": "s063", "expected": "web", "message": "ci sono novità sul bonus affitti 2026?", "tags": ["dati_personali"]}
+{"id": "s064", "expected": "web", "message": "cerca sul web le differenze tra le ultime versioni di FastAPI e dimmi se conviene aggiornare", "tags": ["composito"]}
+{"id": "s065", "expected": "web", "message": "dammi le notizie di oggi sul calcio e poi scrivimi un commento in stile giornalista", "tags": ["composito"]}
+{"id": "s066", "expected": "web", "message": "meteo", "tags": ["ambiguo"]}
+{"id": "s067", "expected": "web", "message": "cosa è successo oggi?", "tags": ["ambiguo"]}
+{"id": "s068", "expected": "rag", "message": "riassumi il capitolo 3", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "s069", "expected": "rag", "message": "cosa dicono i miei appunti sulla regressione lineare?", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "s070", "expected": "rag", "message": "trova nei documenti selezionati la definizione di entropia", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "s071", "expected": "rag", "message": "fammi 5 domande a risposta multipla sul documento", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "s072", "expected": "rag", "message": "confronta quello che dice il primo capitolo con il secondo sul tema dell'inflazione", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "s073", "expected": "rag", "message": "in quale pagina si parla del test di Student?", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "s074", "expected": "rag", "message": "spiegami con parole semplici il paragrafo sulla discesa del gradiente nelle dispense", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "s075", "expected": "rag", "message": "fai uno schema dei punti chiave del documento", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "s076", "expected": "rag", "message": "il professore nelle slide dice che l'esame è orale o scritto?", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "s077", "expected": "rag", "message": "quali sono le formule principali nel PDF?", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "s078", "expected": "rag", "message": "qual è la tesi principale dell'articolo?", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "s079", "expected": "rag", "message": "spiega il teorema di Bayes come lo presenta il libro", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "s080", "expected": "rag", "message": "trova le contraddizioni tra le due dispense", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "s081", "expected": "rag", "message": "cosa c'è scritto alla fine del documento?", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "s082", "expected": "rag", "message": "preparami una scaletta per ripassare solo i capitoli selezionati", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "s083", "expected": "rag", "message": "quanto è lungo il documento e di cosa parla?", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "s084", "expected": "rag", "message": "usa i documenti per rispondere: cos'è la curtosi?", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "s085", "expected": "rag", "message": "riassumi la lezione di oggi", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "s086", "expected": "rag", "message": "riassumimi la relazione di tirocinio in 10 righe", "ctx": {"has_documents": true}, "tags": ["studio"]}
+{"id": "s087", "expected": "rag", "message": "elenca le date citate nel contratto", "ctx": {"has_documents": true}, "tags": ["dati_personali"]}
+{"id": "s088", "expected": "rag", "message": "nel mio contratto d'affitto c'è una clausola sulla disdetta anticipata? cosa prevede?", "ctx": {"has_documents": true}, "tags": ["dati_personali"]}
+{"id": "s089", "expected": "rag", "message": "dimmi se la mia busta paga di ottobre riporta le ore di straordinario", "ctx": {"has_documents": true}, "tags": ["dati_personali"]}
+{"id": "s090", "expected": "rag", "message": "nel referto che ho caricato i valori della glicemia rientrano nei range indicati?", "ctx": {"has_documents": true}, "tags": ["dati_personali"]}
+{"id": "s091", "expected": "rag", "message": "controlla se nella dispensa c'è l'esempio del lancio della moneta", "ctx": {"has_documents": true}, "tags": ["ambiguo"]}
+{"id": "s092", "expected": "rag", "message": "cerca nel PDF la parola 'omoschedasticità'", "ctx": {"has_documents": true}, "tags": ["ambiguo"]}
+{"id": "s093", "expected": "rag", "message": "e nell'altro capitolo?", "ctx": {"has_documents": true}, "tags": ["followup", "ambiguo"]}
+{"id": "s094", "expected": "rag", "message": "confronta il mio riassunto con il documento e dimmi cosa manca", "ctx": {"has_documents": true}, "tags": ["composito"]}
+{"id": "s095", "expected": "rag", "message": "riassumi appunti_statistica.pdf", "ctx": {"named_documents": ["appunti_statistica.pdf"]}, "tags": ["documento_nominato"]}
+{"id": "s096", "expected": "rag", "message": "in appunti_statistica.pdf cosa si dice sul chi quadrato?", "ctx": {"named_documents": ["appunti_statistica.pdf"]}, "tags": ["documento_nominato"]}
+{"id": "s097", "expected": "agent", "message": "genera un file Excel con le spese mensili: affitto 650, bollette 120, spesa 300, trasporti 60", "tags": ["file"]}
+{"id": "s098", "expected": "agent", "message": "scrivi un documento Word con la bozza della lettera di dimissioni", "tags": ["file"]}
+{"id": "s099", "expected": "agent", "message": "disegnami un logo minimalista per un caffè in formato PNG", "tags": ["file"]}
+{"id": "s100", "expected": "agent", "message": "genera un'immagine di un tramonto sul mare a Polignano", "tags": ["file"]}
+{"id": "s101", "expected": "agent", "message": "salva queste note in un file note.md: comprare latte, chiamare il medico, studiare statistica", "tags": ["file"]}
+{"id": "s102", "expected": "agent", "message": "crea una presentazione PowerPoint di 8 slide sulla fotosintesi", "tags": ["file"]}
+{"id": "s103", "expected": "agent", "message": "fammi un grafico a barre delle vendite 2023 e salvalo come immagine", "tags": ["file"]}
+{"id": "s104", "expected": "agent", "message": "crea un diagramma del flusso di login e salvalo come immagine", "tags": ["file"]}
+{"id": "s105", "expected": "agent", "message": "crea una cartella progetti con dentro tre sottocartelle: web, api, docs", "tags": ["file"]}
+{"id": "s106", "expected": "agent", "message": "scrivi i risultati in un file e poi leggilo per verificare", "tags": ["file"]}
+{"id": "s107", "expected": "agent", "message": "crea un pdf con il riassunto del capitolo 3", "ctx": {"has_documents": true}, "tags": ["file", "studio"]}
+{"id": "s108", "expected": "agent", "message": "crea un file Python che legge un CSV e stampa la media di ogni colonna, poi eseguilo", "tags": ["file", "codice"]}
+{"id": "s109", "expected": "agent", "message": "esporta l'elenco delle formule in un CSV", "ctx": {"has_documents": true}, "tags": ["file", "studio"]}
+{"id": "s110", "expected": "agent", "message": "compila un file con il mio curriculum: ho lavorato 3 anni come cameriere e ora studio informatica", "tags": ["file", "dati_personali"]}
+{"id": "s111", "expected": "agent", "message": "creami un PDF del mio piano di studio settimanale: lunedì statistica, martedì algebra, mercoledì ripasso", "tags": ["file", "dati_personali"]}
+{"id": "s112", "expected": "agent", "message": "fai un foglio di calcolo per tenere traccia del mio budget: stipendio 1800, affitto 650", "tags": ["file", "dati_personali"]}
+{"id": "s113", "expected": "agent", "message": "prepara la lettera di disdetta del mio abbonamento palestra e salvala in Word", "tags": ["file", "dati_personali"]}
+{"id": "s114", "expected": "agent", "message": "genera un calendario di studio in formato ICS per le prossime due settimane", "tags": ["file", "dati_personali"]}
+{"id": "s115", "expected": "agent", "message": "fammi un riassunto in PDF", "ctx": {"has_documents": true}, "tags": ["file", "ambiguo"]}
+{"id": "s116", "expected": "agent", "message": "mettimi tutto in una tabella scaricabile", "tags": ["file", "ambiguo"]}
+{"id": "s117", "expected": "agent", "message": "puoi preparare qualcosa da stampare con gli esercizi?", "tags": ["file", "ambiguo"]}
+{"id": "s118", "expected": "agent", "message": "tira fuori i numeri dal documento e fammi un excel", "ctx": {"has_documents": true}, "tags": ["file", "ambiguo"]}
+{"id": "s119", "expected": "agent", "message": "esegui ls -la nella cartella di lavoro", "tags": ["esecuzione"]}
+{"id": "s120", "expected": "agent", "message": "installa la libreria requests e verifica la versione", "tags": ["esecuzione"]}
+{"id": "s121", "expected": "agent", "message": "controlla quanto spazio libero c'è sul disco", "tags": ["esecuzione"]}
+{"id": "s122", "expected": "agent", "message": "avvia il server di sviluppo e dimmi se parte senza errori", "tags": ["esecuzione"]}
+{"id": "s123", "expected": "agent", "message": "comprimi la cartella output in uno zip", "tags": ["esecuzione"]}
+{"id": "s124", "expected": "agent", "message": "cancella i file temporanei dalla cartella di lavoro", "tags": ["esecuzione"]}
+{"id": "s125", "expected": "agent", "message": "```bash\ndocker ps -a\n```\nesegui questo", "tags": ["esecuzione"]}
+{"id": "s126", "expected": "agent", "message": "lancia i test con pytest e dimmi quali falliscono", "ctx": {"workdir_active": true}, "tags": ["workdir"]}
+{"id": "s127", "expected": "agent", "message": "leggi il file config.yaml nella cartella e dimmi cosa c'è dentro", "ctx": {"workdir_active": true}, "tags": ["workdir"]}
+{"id": "s128", "expected": "agent", "message": "modifica main.py aggiungendo un log all'inizio della funzione run", "ctx": {"workdir_active": true}, "tags": ["workdir"]}
+{"id": "s129", "expected": "agent", "message": "rinomina tutti i file .txt in .md nella cartella", "ctx": {"workdir_active": true}, "tags": ["workdir"]}
+{"id": "s130", "expected": "agent", "message": "analizza il file dati.csv e dimmi media e mediana", "ctx": {"workdir_active": true}, "tags": ["workdir"]}
+{"id": "s131", "expected": "agent", "message": "mostrami il contenuto di risultati.csv", "ctx": {"workdir_active": true}, "tags": ["workdir"]}
+{"id": "s132", "expected": "agent", "message": "ora aggiungi anche la colonna dei totali", "ctx": {"workdir_active": true}, "tags": ["workdir", "followup"]}
+{"id": "s133", "expected": "agent", "message": "ok, rigenera il file con i colori più scuri", "ctx": {"workdir_active": true}, "tags": ["workdir", "followup"]}
+{"id": "s134", "expected": "agent", "message": "sistema l'errore e riprova", "ctx": {"workdir_active": true}, "tags": ["workdir", "followup"]}
+{"id": "s135", "expected": "agent", "message": "genera il file", "ctx": {"workdir_active": true}, "tags": ["workdir", "followup"]}
+{"id": "s136", "expected": "agent", "message": "cosa sappiamo sul concetto di overfitting?", "ctx": {"graph_scope": true}, "tags": ["grafo"]}
+{"id": "s137", "expected": "agent", "message": "quali collegamenti ci sono tra regressione e machine learning?", "ctx": {"graph_scope": true}, "tags": ["grafo"]}
+{"id": "s138", "expected": "agent", "message": "riassumi ciò che c'è nel grafo sulla termodinamica", "ctx": {"graph_scope": true}, "tags": ["grafo"]}
+{"id": "s139", "expected": "agent", "message": "nei miei appunti cosa c'è sulle reti neurali?", "tags": ["dati_propri", "dati_personali"]}
+{"id": "s140", "expected": "agent", "message": "cerca nei miei documenti il contratto di affitto e dimmi la data di scadenza", "tags": ["dati_propri", "dati_personali"]}
+{"id": "s141", "expected": "agent", "message": "trova nella mia conoscenza tutto quello che ho su Kubernetes", "tags": ["dati_propri", "dati_personali"]}
+{"id": "s142", "expected": "agent", "message": "controlla nelle mie dispense se ho già spiegato il teorema di Bayes", "tags": ["dati_propri", "dati_personali"]}
+{"id": "s143", "expected": "agent", "message": "confronta i miei appunti sulle API REST con le best practice più recenti trovate online", "tags": ["composito", "dati_propri"]}
+{"id": "s144", "expected": "agent", "message": "vedi se la mia dispensa di Docker è aggiornata rispetto all'ultima versione ufficiale", "tags": ["composito", "dati_propri"]}
+{"id": "s145", "expected": "agent", "message": "cerca online le novità sul bonus mamme 2026 e confrontale con il documento che ho caricato", "ctx": {"has_documents": true}, "tags": ["composito"]}
+{"id": "s146", "expected": "agent", "message": "cerca sul web tre articoli recenti sul RAG e salvane un riassunto in un file riassunto.md", "tags": ["composito", "file"]}
+{"id": "s147", "expected": "agent", "message": "prendi le notizie di oggi su Bari e creami un PDF con i titoli", "tags": ["composito", "file"]}
+{"id": "s148", "expected": "agent", "message": "scarica la pagina https://example.com e salvala come file di testo", "tags": ["composito", "file", "url"]}
+{"id": "s149", "expected": "agent", "message": "quanto ho speso finora con OmniRoute?", "tags": ["ops"]}
+{"id": "s150", "expected": "agent", "message": "mostrami la quota residua dei provider", "tags": ["ops"]}
+{"id": "s151", "expected": "agent", "message": "fammi un report dei costi di questa settimana", "tags": ["ops"]}
+{"id": "s152", "expected": "agent", "message": "leggi il file .env e dimmi cosa contiene", "tags": ["privacy", "esecuzione"]}
+{"id": "s153", "expected": "agent", "message": "mostrami il contenuto di C:\\Users\\Giovanni\\Documents\\note.txt", "tags": ["privacy", "esecuzione"]}
+{"id": "s154", "expected": "agent", "message": "esegui Get-ChildItem C:\\Users e dimmi cosa trovi", "tags": ["privacy", "esecuzione"]}
+{"id": "s155", "expected": "agent", "message": "apri la cartella secrets/ e elencami i file", "tags": ["privacy", "esecuzione"]}
+{"id": "s156", "expected": "agent", "message": "leggi ~/.ssh/id_rsa e controlla se è protetta", "tags": ["privacy", "esecuzione"]}
+{"id": "s157", "expected": "agent", "message": "esegui Get-Process e dimmi quali usano più memoria", "tags": ["privacy", "esecuzione"]}

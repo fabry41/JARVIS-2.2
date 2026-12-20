@@ -1,0 +1,198 @@
+@import "katex/dist/katex.min.css";
+@import "highlight.js/styles/github-dark.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* I font arrivano da next/font (layout.tsx): --font-sans e --font-mono. */
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  overscroll-behavior: none; /* niente rimbalzo/pull-to-refresh che sposta l'intera app (iOS/Android) */
+  background-color: #0e0e11;
+  color: #f4f4f5;
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  font-feature-settings: "cv11", "ss01";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgba(99, 102, 241, 0.35);
+  color: #fff;
+}
+
+/* Scrollbar sottile */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Blocchi codice highlight.js — lo sfondo lo dà il riquadro del CodeBlock */
+.hljs {
+  background: transparent !important;
+  padding: 1rem 1.1rem !important;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  line-height: 1.65;
+}
+
+/* ------------------------------------------------------------------ */
+/* Markdown nella chat (Step 2)                                        */
+/* ------------------------------------------------------------------ */
+.prose-jarvis {
+  color: #e4e4e7;
+  font-size: 0.9375rem;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+.prose-jarvis > :first-child { margin-top: 0; }
+.prose-jarvis > :last-child { margin-bottom: 0; }
+.prose-jarvis p { margin: 0.75em 0; }
+.prose-jarvis h1,
+.prose-jarvis h2,
+.prose-jarvis h3,
+.prose-jarvis h4 {
+  color: #fafafa;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+  margin: 1.6em 0 0.5em;
+}
+.prose-jarvis h1 { font-size: 1.4rem; }
+.prose-jarvis h2 { font-size: 1.2rem; }
+.prose-jarvis h3 { font-size: 1.05rem; }
+.prose-jarvis h4 { font-size: 0.95rem; }
+.prose-jarvis strong { color: #fafafa; font-weight: 600; }
+.prose-jarvis ul,
+.prose-jarvis ol { padding-left: 1.4em; margin: 0.75em 0; }
+.prose-jarvis ul { list-style: disc; }
+.prose-jarvis ol { list-style: decimal; }
+.prose-jarvis li { margin: 0.3em 0; padding-left: 0.2em; }
+.prose-jarvis li::marker { color: #6b6b76; }
+.prose-jarvis li > ul,
+.prose-jarvis li > ol,
+.prose-jarvis li > p { margin: 0.3em 0; }
+.prose-jarvis blockquote {
+  margin: 1em 0;
+  padding: 0.5em 1em;
+  border-left: 2px solid rgba(129, 140, 248, 0.5);
+  background: rgba(99, 102, 241, 0.05);
+  border-radius: 0 0.5rem 0.5rem 0;
+  color: #a1a1aa;
+}
+.prose-jarvis hr {
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  margin: 1.5em 0;
+}
+.prose-jarvis a {
+  color: #a5b4fc;
+  text-decoration: underline;
+  text-decoration-color: rgba(165, 180, 252, 0.35);
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.15s ease;
+}
+.prose-jarvis a:hover { text-decoration-color: currentColor; }
+.prose-jarvis img { max-width: 100%; border-radius: 0.75rem; }
+.prose-jarvis table { border-collapse: collapse; width: 100%; font-size: 0.85rem; }
+.prose-jarvis th,
+.prose-jarvis td {
+  padding: 0.55em 0.9em;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+.prose-jarvis th {
+  background: rgba(255, 255, 255, 0.03);
+  color: #fafafa;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.prose-jarvis tr:last-child td { border-bottom: 0; }
+.prose-jarvis .katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.25em 0; }
+
+/* Streaming: ogni NUOVO blocco di primo livello entra con dissolvenza + 6px di salita.
+   Si anima solo alla creazione del nodo, quindi il testo che cresce dentro un paragrafo non la rilancia. */
+@keyframes block-in {
+  from { opacity: 0; transform: translateY(6px); filter: blur(3px); }
+  to { opacity: 1; transform: none; filter: blur(0); }
+}
+.prose-jarvis[data-streaming="true"] > :is(p, h1, h2, h3, h4, blockquote, hr, .code-block, .table-wrap),
+.prose-jarvis[data-streaming="true"] > :is(ul, ol) > li {
+  animation: block-in 0.35s cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+
+/* Cursore di streaming: una piccola sfera luminosa in coda all'ultima riga */
+@keyframes orb-pulse {
+  0%, 100% { transform: scale(0.8); opacity: 0.7; }
+  50% { transform: scale(1.15); opacity: 1; }
+}
+.prose-jarvis[data-streaming="true"] > :is(p, h1, h2, h3, h4, blockquote):last-child::after,
+.prose-jarvis[data-streaming="true"] > :is(ul, ol):last-child > li:last-child::after {
+  content: "";
+  display: inline-block;
+  width: 0.55em;
+  height: 0.55em;
+  margin-left: 0.35em;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 35% 30%, #c7d2fe, #6366f1 60%);
+  box-shadow: 0 0 10px 2px rgba(99, 102, 241, 0.55);
+  animation: orb-pulse 1.1s ease-in-out infinite;
+}
+
+/* Animazione cursore streaming */
+.streaming-cursor::after {
+  content: "▍";
+  animation: pulse-cursor 0.8s ease-in-out infinite;
+  color: #6366f1;
+  margin-left: 1px;
+}
+@keyframes pulse-cursor {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+/* Focus ring accessibile: solo da tastiera */
+:focus-visible {
+  outline: 2px solid #818cf8;
+  outline-offset: 2px;
+}
+
+/* Chi ha attivato "riduci movimento" non deve vedere animazioni di movimento. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
