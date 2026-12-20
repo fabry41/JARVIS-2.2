@@ -264,7 +264,9 @@ print(ctx.hash(sys.argv[1]))
     rm -rf "$HASH_VENV_DIR"
 
     set_env_var "ADMIN_USERNAME" "$ADMIN_USER_INPUT"
-    set_env_var "ADMIN_PASSWORD_HASH" "$ADMIN_PASSWORD_HASH"
+    # L'hash bcrypt contiene dei "$": senza virgolette singole Docker Compose li legge come
+    # variabili (es. $Z6wa), le sostituisce con il vuoto e l'hash arriva al backend corrotto.
+    set_env_var "ADMIN_PASSWORD_HASH" "'${ADMIN_PASSWORD_HASH}'"
     unset ADMIN_PASS_INPUT ADMIN_PASS_CONFIRM
 
     log_ok "Credenziali amministratore salvate in .env (password mai salvata in chiaro)."
